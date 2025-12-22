@@ -1,0 +1,11 @@
+{
+    "total amount": ["total", "amount", "basic rent", "rental amount", "rent amount", "total due"],
+    "account number": ["account number", "acct no", "a/c no", "ac no", "iban"],
+    "account name": ["account name", "beneficiary name", "vendor name"],
+    "branch code": ["branch code", "branch no", "routing number"],
+    "bank name": ["bank name", "issuing bank"],
+    "vendor name": ["vendor", "vendor name", "supplier name"],
+    "address": ["address", "addr", "location"],
+    "country": ["country", "nation"],
+    "zip": ["zip", "postal code", "zipcode"]
+}
